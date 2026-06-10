@@ -4,14 +4,11 @@
 -🗺 擅長 **觀光/旅遊**
 - 👨 目標 **觀光好手**
 -🗺 作品 **資料視覺化**
-
-<img width="710" height="711" alt="IMG_1421" src="https://github.com/user-attachments/assets/8ffbc2f3-e252-45d4-863a-76f6ab13de1c" />
-<img width="710" height="711" alt="IMG_1421" src="https://github.com/user-attachments/assets/c68aff54-ee54-49dc-a90d-1381c5db49c7" />
-<img width="710" height="711" alt="IMG_1421" src="https://github.com/user-attachments/assets/8bad15d5-0a15-428f-b4e9-483afbefd217" />
-<img width="710" height="711" alt="IMG_1421" src="https://github.com/user-attachments/assets/6c3afb43-b140-46bd-8051-8c42d3032a9e" />
-<img width="710" height="711" alt="IMG_1421" src="https://github.com/user-attachments/assets/451c0913-e93b-4488-ba48-de031e29c088" />
-
-
+<img width="200" height="300" alt="IMG_3462" src="https://github.com/user-attachments/assets/dbc24ae6-a8b7-45ba-b34d-612968212bc0" />
+<img width="200" height="300" alt="IMG_3364" src="https://github.com/user-attachments/assets/5ea5b38c-f658-44d7-a3a8-255368501a0d" />
+<img width="200" height="300" alt="IMG_3463" src="https://github.com/user-attachments/assets/c00200c1-3892-4581-ac04-9cd7cabc838e" />
+<img width="200" height="300" alt="IMG_3462" src="https://github.com/user-attachments/assets/dbc24ae6-a8b7-45ba-b34d-612968212bc0" />
+<img width="200" height="300" alt="IMG_3364" src="https://github.com/user-attachments/assets/5ea5b38c-f658-44d7-a3a8-255368501a0d" />
 ### 📬 如何聯絡我
-- ✉ **Email:** 
-- 📸 **IG:** 
+- ✉ **Email:** phamhao2k6@gmail.com
+- 📸 **IG:** haohaochuacay
